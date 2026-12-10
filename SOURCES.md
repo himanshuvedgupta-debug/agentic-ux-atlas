@@ -18,3 +18,5 @@ Also referenced:
 - CopilotKit's talk on AG-UI and the generative UI spectrum; Emily Campbell on Dive Club; Doug (LightFern) on agent guardrails and verification
 
 Sources checked 10 December 2026. Pattern counts reflect the libraries on that date.
+
+Pattern names come from the libraries credited here and remain their authors' vocabulary. The MIT license covers the text and structure of this skill.
