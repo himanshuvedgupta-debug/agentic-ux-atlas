@@ -1,6 +1,25 @@
-# Agentic UX Atlas
+<p align="center">
+  <img src="docs/images/logo.svg" width="96" height="96" alt="Agentic UX Atlas logo">
+</p>
 
-A free Claude skill for designing AI products people trust. It covers all 290 patterns from the four main AI UX libraries, merged into one atlas of 233 entries in 16 families. It picks the patterns your product needs from how your agent is built and what it could break.
+<h1 align="center">Agentic UX Atlas</h1>
+
+<p align="center">
+  A free Claude skill for designing AI products people trust.<br>
+  233 patterns in 16 families · 14 screen states · 10 sector playbooks · MIT licence
+</p>
+
+<p align="center">
+  <a href="https://www.nervurepartners.com/agentic-ux-patterns/"><b>See the atlas online</b></a> ·
+  <a href="#install">Install</a> ·
+  <a href="#try-it">Try it</a>
+</p>
+
+<p align="center">
+  <img src="docs/images/hero.png" alt="The Agentic UX patterns page: how to design AI agents people trust">
+</p>
+
+It covers all 290 patterns from the four main AI UX libraries, merged into one atlas of 233 entries in 16 families. It picks the patterns your product needs from how your agent is built and what it could break.
 
 Made by [Nervure Partners](https://www.nervurepartners.com/agentic-ux-patterns/), a product design and AI studio.
 
@@ -10,6 +29,30 @@ Made by [Nervure Partners](https://www.nervurepartners.com/agentic-ux-patterns/)
 - **Review**: give it a screenshot, Figma frame, URL or code. It runs a 12-check agentic UX review and returns fixes in order of risk.
 - **Build**: writes the UI in your project's own design system (Claude Code), builds frames in Figma (through the Figma MCP server), or writes a ready prompt for Figma Make, Lovable, v0 or Bolt.
 - **Explain**: ask what any AI UX pattern is and get a plain answer with a sector example.
+
+## See it
+
+The [online atlas](https://www.nervurepartners.com/agentic-ux-patterns/) is built from the same files as this skill.
+
+**Before and after.** Five patterns on one invoice agent: progress, plan, sources, approval and control.
+
+<img src="docs/images/before-after.png" alt="Before and after: an invoice agent with and without five agentic UX patterns">
+
+**From engine to screen.** How your agent is built decides what the screen must show, with the exact UI for each of 22 engineering patterns.
+
+<img src="docs/images/engine-to-screen.png" alt="Engineering patterns mapped to the screen elements they need">
+
+**Design every state.** Agents break between empty and done. A wireframe for each of the 14 states.
+
+<img src="docs/images/states.png" alt="Skeleton wireframes for 14 agent states">
+
+**Trust score.** The 12-check review as a two-minute self-check, with the fixes that matter most.
+
+<img src="docs/images/trust-score.png" alt="Trust score: 12 questions with a live score and fixes">
+
+**The atlas.** 233 patterns in 16 families, searchable, each with when to use it and what to watch out for.
+
+<img src="docs/images/patterns.png" alt="The pattern atlas with family filters and search">
 
 ## What's inside
 
