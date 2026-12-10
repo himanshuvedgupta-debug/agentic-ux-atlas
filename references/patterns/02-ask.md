@@ -1,0 +1,31 @@
+# 2. Ask: inputs and prompt authoring
+
+"How do I tell it what I want?" Free text is flexible but hard. These patterns range from raw input to fully structured controls. Pick the least structure that still gets a good result.
+
+| Pattern | What it is | Use when | Watch out | Sources |
+| --- | --- | --- | --- | --- |
+| ★ Open input (Raw text input) | A free-form text box for natural-language requests | General assistants; expert users | Using it as the only input when the task has a known structure | SoA Open input, AIP Raw Text Input |
+| ★ Structured prompt | A form that scaffolds the request with the fields a good prompt needs | Repeated tasks where quality depends on detail (briefs, reports) | Long forms; keep optional fields collapsed | AIP Structured Prompt |
+| Paginated prompt | A structured prompt split across steps to keep focus | Complex briefs; mobile | Hiding earlier answers the user may want to change | AIP Paginated Prompt |
+| Madlibs (Cloze passage, Prompt placeholder values) | A sentence with blanks the user fills ("Write a [tone] email to [person] about [topic]") | Repeatable generation where format must stay fixed | Too many blanks; three is plenty | SoA Madlibs, AIP Cloze Passage, AIP Prompt Placeholder Values |
+| Configurable controls | Dropdowns, toggles and chips that build the prompt for the user | Non-technical users; narrow, well-understood tasks | Losing the escape hatch to free text | AIP Configurable Controls |
+| Multimodal input (Image input) | Text, images and files combined in one request | Visual or document-heavy tasks | Not showing what was actually attached | [PG](https://aiuxplayground.com/pattern/multimodal-input), AIP Image Input |
+| ★ Attachments (Reference material, Context chips, File upload preview) | Files and sources added as removable chips that anchor the answer | Any task grounded in the user's own material | Silent truncation; show size, pages and what was read | SoA Attachments, AIP Reference Material, [PG](https://aiuxplayground.com/pattern/context-chip-management), [PG](https://aiuxplayground.com/pattern/file-upload-preview) |
+| Context mentions | Typing @ to reference a file, person, record or agent | Tools with many objects the AI can act on | Ambiguous matches; show the picked object clearly | [PG](https://aiuxplayground.com/pattern/mention) |
+| Slash commands | Typing / for a menu of AI actions | Power users; editors and chat | Commands that are undiscoverable without the slash | [PG](https://aiuxplayground.com/pattern/slash-command) |
+| Command bar | A ⌘K palette that mixes search, navigation and AI actions | Large products | Mixing so much that results get noisy | [PG](https://aiuxplayground.com/pattern/command-bar) |
+| Inline action (AI context menu, Magic edit) | Select something on the page, then ask or act on it in place | Documents, code, design canvases | Replacing text without a diff or undo | SoA Inline action, [PG](https://aiuxplayground.com/pattern/context-menu), [PG](https://aiuxplayground.com/pattern/magic-edit) |
+| Inline suggestions (Smart autocomplete, Predictive type) | Ghost text that completes what the user is typing; Tab to accept | Writing, code, forms | Completions that fight the user's intent; easy dismiss is essential | AIP Inline Suggestions, [PG](https://aiuxplayground.com/pattern/smart-autocomplete), [PG](https://aiuxplayground.com/pattern/predictive-type) |
+| Prompt quality feedback | A live signal that the request is too vague or missing detail | Tasks where vague input wastes long or costly runs | Scolding; suggest the missing piece instead | AIP Prompt Quality Feedback |
+| ★ Prompt enhancer (Editing assistance) | The AI rewrites the user's short request into a fuller one for approval before running | Builders and generators (apps, images, research) | Rewriting so much the user's intent is lost; show the change | SoA Prompt enhancer, AIP Editing Assistance |
+| Prompt templates (Presets) | Saved and shared prompts, plus a library of proven ones | Teams with repeated tasks | A stale library nobody curates | AIP Prompt Templates, KUX Prompt presets and templates |
+| Auto-fill | One prompt applied across many fields or rows at once | Spreadsheets, tables, bulk content | Applying to everything without a preview of a few rows | SoA Auto-fill |
+| Smart form fill | Pastes unstructured text and splits it into the right form fields | Checkout, CRM entry, onboarding | Silent mistakes in critical fields; highlight what was filled | [PG](https://aiuxplayground.com/pattern/smart-fill) |
+| Natural-language filter (Scoping) | A plain-language request turned into editable filter chips | Search, catalogues, data tables | Hiding how the request was interpreted | [PG](https://aiuxplayground.com/pattern/nl-filter), KUX Scoping |
+| Tool switching | Choosing a capability (search, reasoning, image) inside the composer | Assistants with several tools | Too many toggles; default intelligently | [PG](https://aiuxplayground.com/pattern/tool-switching) |
+| Input mode toggle (Voice input) | Switching between typing, voice and dictation | Mobile, hands-busy, accessibility | No visual confirmation of what was heard | [PG](https://aiuxplayground.com/pattern/input-mode-toggle), [PG](https://aiuxplayground.com/pattern/voice-input), AIP Voice Input |
+| Gesture input | Drawing, circling or scribbling on content to trigger AI actions | Canvas, image and touch tools | Gestures with no discoverable hint | [PG](https://aiuxplayground.com/pattern/gesture-input) |
+| Batch input | Several inputs processed in one go, with per-item status | Documents, images, records at volume | One failure blocking the batch | [PG](https://aiuxplayground.com/pattern/batch-input-processing) |
+| Agent initial command | A clear, well-formed first instruction that sets an agent's task and limits | Agents that run for a long time after one instruction | Starting a long run from a vague command; pair with a plan | AIP AI Agent Initial Command |
+
+**Sector example.** A property-management agent replaces its open chat box with a structured request for maintenance jobs (unit, issue, urgency, photo), keeps @mentions for tenants and contractors, and runs an enhancer that turns "fix the leak in 4B" into a full work order for approval.
