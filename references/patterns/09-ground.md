@@ -12,7 +12,7 @@
 | Multiple presented options | Offers two or three distinct options with trade-offs instead of one answer | Decisions where the right choice depends on the user | Options that differ only cosmetically | AUX 6.4 |
 | Counter-evidence | Shows the strongest evidence against the answer | Research, investment, medical, legal | Token "however" lines | AUX 6.6 |
 | Branching | Explores the reasons and consequences of a claim as a tree | Strategy, analysis, teaching | Trees too deep to follow | KUX Branching |
-| ★ Verification next steps | Concrete actions to check an uncertain answer (open this contract, call this number) | High-stakes answers the AI can't fully verify | Generic "please verify" | [PG](https://aiuxplayground.com/pattern/verification-next-steps) |
+| ★ Verification next steps | Specific ways to check an uncertain answer (open this contract, call this number) | High-stakes answers the AI can't fully verify | Generic "please verify" | [PG](https://aiuxplayground.com/pattern/verification-next-steps) |
 | Caveat | States limits and risks of the answer or the model plainly | Advice in regulated or safety areas | Boilerplate disclaimers everyone skips | SoA Caveat |
 | Bias detection | Flags output that may be biased, with a rewrite | Hiring, lending, content about people | Flagging without explaining why | [PG](https://aiuxplayground.com/pattern/bias-detection) |
 | Human verified vs AI generated | Marks which parts were checked by a person and which weren't | Mixed human and AI content, especially clinical or legal | Badges without real verification behind them | KUX Human verified vs AI-generated |

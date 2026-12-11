@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | ★ Disclosure | Clearly marks AI-generated or AI-delivered content and conversations | Anywhere a person could mistake AI for a human or verified fact | Disclosure only in the footer | SoA Disclosure |
 | Watermark | Machine- or human-readable marks on generated media | Images, audio, video, documents leaving the product | Marks that strip off with a crop | SoA Watermark |
-| Name | How the AI is referred to across the product | Every product with an assistant | Human names that imply a person | SoA Name |
+| Name | What the product calls its assistant, used the same way everywhere | Every product with an assistant | Human names that imply a person | SoA Name |
 | Avatar | A visual identity for the AI | Conversational products | Faces that suggest a human | SoA Avatar |
 | Personality | The AI's consistent character and humour | Consumer products, brand-led assistants | Personality that undermines bad-news moments | SoA Personality |
 | Colour | A consistent colour cue for AI features and content | Products mixing AI and non-AI features | Purple-gradient sameness; pick a cue that fits the brand | SoA Color |

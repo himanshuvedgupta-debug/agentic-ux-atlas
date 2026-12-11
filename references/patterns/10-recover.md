@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | ★ Safe failure states (Failure disclosure) | Says clearly that it couldn't do something, what it kept, and the best next action | Every agent; tools and APIs will fail | Pretending to succeed, or a dead-end error | AUX 9.1, [PG](https://aiuxplayground.com/pattern/failure-disclosure) |
 | Error recovery strategies | Visible retry, fallback and hand-off rules when a step fails | Agents calling external services | Silent infinite retries | [PG](https://aiuxplayground.com/pattern/error-recovery-strategies) |
-| Self-correction | The agent detects its own error and retries with a visible fix | Code, data and form-filling agents | Hiding that a correction happened | [PG](https://aiuxplayground.com/pattern/correction) |
+| Self-correction | The agent notices its own mistake and retries, showing what it fixed | Code, data and form-filling agents | Hiding that a correction happened | [PG](https://aiuxplayground.com/pattern/correction) |
 | ★ Guided repair flows (Error recovery) | Step-by-step help to fix a wrong result: undo, correct, clarify | Results users will often need to correct | Making people start from scratch | AUX 9.2, KUX Error recovery |
 | Repair contract | Captures what to fix as a rule so the same mistake doesn't recur | Repeated tasks for the same user or account | Rules saved without the user seeing them | [PG](https://aiuxplayground.com/pattern/repair-contract) |
 | Edit request | Lets the user edit their earlier request and rerun from there | Chat and agents | Losing everything after the edited turn | AUX 4.2 |

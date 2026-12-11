@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | ★ Agent payment approval | Approve each agent charge before money moves, with item, price, seller and expiry | Any agent that can pay | Approvals that show only a total | [PG](https://aiuxplayground.com/pattern/agent-payment-approval) |
 | ★ Agent spending limit | A cap set in advance per charge, merchant, category or period | Delegated purchasing | Limits nobody sees until a purchase fails | [PG](https://aiuxplayground.com/pattern/agent-spending-limit) |
-| Virtual card | A one-time card scoped to one merchant and amount for the agent | Agentic checkout | Reusing broad cards for convenience | [PG](https://aiuxplayground.com/pattern/virtual-card) |
+| Virtual card | A single-use card locked to one seller and a set amount, issued for the agent | Agentic checkout | Reusing broad cards for convenience | [PG](https://aiuxplayground.com/pattern/virtual-card) |
 | Merchant of record | Shows who sells, who handles returns, and which stores block agents | Agents buying across stores | Hiding that a marketplace seller is not the brand | [PG](https://aiuxplayground.com/pattern/merchant-of-record) |
 | Purchase activity log | What the agent bought, is waiting to buy, and what shipped | Ongoing delegated buying | Logs without cancel or return actions | [PG](https://aiuxplayground.com/pattern/activity-log) |
 | Universal cart | One cart across several merchants when AI shops for you | Comparison and bundle shopping | Mixed delivery and return terms hidden | [PG](https://aiuxplayground.com/pattern/universal-cart) |

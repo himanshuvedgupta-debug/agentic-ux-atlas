@@ -20,7 +20,7 @@
 | Auto tagging | Proposes tags or categories from content for the user to accept | Content libraries, tickets, assets | Applying tags without review | [PG](https://aiuxplayground.com/pattern/auto-tag) |
 | Review summary | Pros, cons and themes drawn from many reviews or comments | Commerce, feedback analysis | Hiding minority but serious issues | [PG](https://aiuxplayground.com/pattern/review-summary) |
 | Prompt to UI (Component variants) | Generates editable interface from a text prompt, often in several variants | Design and prototyping tools | Output that ignores the design system | [PG](https://aiuxplayground.com/pattern/prompt-ui), [PG](https://aiuxplayground.com/pattern/component-variants) |
-| Style transfer | Applies a full visual theme to a layout | Design and image tools | Losing content legibility | [PG](https://aiuxplayground.com/pattern/style-transfer) |
+| Style transfer | Restyles a whole layout in a chosen visual look | Design and image tools | Losing content legibility | [PG](https://aiuxplayground.com/pattern/style-transfer) |
 | Style interpolation | Blends between styles with a control | Creative exploration | Hard-to-reproduce results; save the blend | [PG](https://aiuxplayground.com/pattern/style-interpolation) |
 | Theme generation | Creates colour systems and palettes from a prompt or image | Branding and design systems | Palettes that fail contrast; check them | [PG](https://aiuxplayground.com/pattern/theme-gen) |
 | Text-to-image controls | Aspect, style, quality and seed controls around image generation | Image tools | Too many controls up front | [PG](https://aiuxplayground.com/pattern/text-to-image-controls) |
